@@ -1,0 +1,42 @@
+blink:
+  min_interblink_ms: 120
+  max_no_blink_ms: 8000
+  var_drop_blink: 35.0
+  var_drop_micro: 15.0
+  center_alert_sec: 10
+
+  # robust blink tracking
+  min_closed_frames_for_blink: 2
+  min_open_frames_to_clear: 2
+  refractory_sec: 0.25
+  overlay_hold_after_blink_sec: 2.0
+
+redness:
+  red_ratio_warn: 0.18
+
+gaze:
+  offscreen_frames_warn: 45
+
+temporal:
+  smoothing_window: 5
+  analytics_window: 150
+
+rates:
+  window_sec: 60
+  ideal_blink_min: [12, 25]
+
+ambient:
+  ideal_luma: [120, 180]
+
+# tighter hysteresis so the curve crosses decisively
+openness:
+  closed_thresh: 0.30
+  open_thresh: 0.65
+  baseline_window: 30
+  median_filter: 5
+
+checks:
+  blink_every_sec: 5
+
+models:
+  min_face_conf: 0.35

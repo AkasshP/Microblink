@@ -1,0 +1,7 @@
+streamlit>=1.38
+opencv-python
+numpy
+pillow
+pyyaml
+huggingface_hub>=0.25
+ultralytics>=8.0.0

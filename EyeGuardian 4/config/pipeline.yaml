@@ -1,0 +1,14 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+models:
+  yolo_face_weights: "./models/yolov8n-face.pt"
+  yolo_fallback: "yolov8n"
+huggingface:
+  enabled: true
+  sample_model_id: null
+ui:
+  title: "EyeGuardian — OpenFilter+YOLO+HF"
+  show_debug: true
+  max_fps: 30
